@@ -4,6 +4,7 @@ import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CookieBanner } from "@/components/layout/CookieBanner";
+import { ChatWidget } from "@/components/chat/ChatWidget";
 import { OrganizationJsonLd } from "@/components/seo/JsonLd";
 
 const instrumentSans = Instrument_Sans({
@@ -117,6 +118,7 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <ChatWidget />
         <CookieBanner />
       </body>
     </html>
