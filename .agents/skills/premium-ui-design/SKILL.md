@@ -30,3 +30,4 @@ BIGBEN Designs Limited positions itself as an elite UK creative agency competing
 ## 3. Validation Requirements
 - Contrast ratios must achieve WCAG 2.2 AA (minimum 4.5:1 for normal text, 3:1 for large text).
 - Responsive layouts tested at 320px (mobile), 768px (tablet), 1024px (desktop), and 1440px (wide).
+

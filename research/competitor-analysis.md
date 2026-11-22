@@ -162,3 +162,4 @@ Instead of an intimidating "Contact Us" text block or a generic email link:
    - Incorporation date (2021) grounding business longevity.
    - Verified official corporate email (`hello@bigbendesigns.co.uk`).
    - Clear delivery process step-by-step timeline.
+

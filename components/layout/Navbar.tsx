@@ -4,10 +4,11 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BrandLogo } from "@/components/ui/BrandLogo";
-import { Menu, X, ArrowRight, ShieldCheck } from "lucide-react";
+import { Menu, X, ArrowRight, Sparkles, Film } from "lucide-react";
 
 const NAV_LINKS = [
   { href: "/services", label: "Services" },
+  { href: "/services/ai-video-editing", label: "AI Video Studio", isSpecial: true },
   { href: "/packages", label: "Packages" },
   { href: "/portfolio", label: "Portfolio" },
   { href: "/about", label: "About" },
@@ -36,7 +37,7 @@ export function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? "bg-brand-dark/90 backdrop-blur-md border-b border-brand-border py-3 shadow-xl"
+          ? "bg-brand-black/90 backdrop-blur-md border-b border-white/10 py-3 shadow-2xl"
           : "bg-transparent py-5"
       }`}
     >
@@ -46,19 +47,25 @@ export function Navbar() {
           <BrandLogo />
 
           {/* Desktop Navigation */}
-          <nav aria-label="Main Navigation" className="hidden md:flex items-center gap-8">
+          <nav aria-label="Main Navigation" className="hidden lg:flex items-center gap-7">
             {NAV_LINKS.map((link) => {
-              const isActive = pathname === link.href || pathname.startsWith(`${link.href}/`);
+              const isActive = pathname === link.href || (link.href !== "/" && pathname.startsWith(`${link.href}/`));
               return (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`text-sm font-medium transition-colors hover:text-white relative py-1 ${
-                    isActive ? "text-white" : "text-slate-300"
-                  }`}
+                  className={`text-sm font-medium transition-all relative py-1 flex items-center gap-1.5 ${
+                    isActive ? "text-white font-bold" : "text-slate-300 hover:text-white"
+                  } ${link.isSpecial ? "px-3 py-1 rounded-full bg-brand-primary/15 border border-brand-primary/30 text-blue-200 hover:bg-brand-primary/25" : ""}`}
                 >
-                  {link.label}
-                  {isActive && (
+                  {link.isSpecial && <Film className="w-3.5 h-3.5 text-brand-orange" />}
+                  <span>{link.label}</span>
+                  {link.isSpecial && (
+                    <span className="text-[9px] uppercase tracking-wider font-extrabold px-1.5 py-0.2 bg-brand-orange text-white rounded">
+                      Hot
+                    </span>
+                  )}
+                  {isActive && !link.isSpecial && (
                     <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-brand-orange rounded-full" />
                   )}
                 </Link>
@@ -66,67 +73,80 @@ export function Navbar() {
             })}
           </nav>
 
-          {/* Desktop CTA */}
-          <div className="hidden md:flex items-center gap-4">
+          {/* Right Action CTA */}
+          <div className="hidden sm:flex items-center gap-4">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-brand-orange hover:bg-brand-orangeHover transition-all shadow-lg shadow-brand-orange/20 hover:shadow-brand-orange/30 hover:-translate-y-0.5 active:translate-y-0"
+              className="px-5 py-2.5 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white text-xs sm:text-sm font-bold transition-all shadow-[0_0_20px_rgba(255,101,31,0.3)] flex items-center gap-2 group"
             >
               <span>Get a Quote</span>
-              <ArrowRight className="w-4 h-4" />
+              <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
             </Link>
           </div>
 
-          {/* Mobile Menu Button */}
-          <button
-            type="button"
-            onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-brand-surface focus:outline-none focus:ring-2 focus:ring-brand-orange"
-            aria-expanded={isOpen}
-            aria-label="Toggle navigation menu"
-          >
-            {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-          </button>
+          {/* Mobile Hamburger Toggle */}
+          <div className="flex items-center gap-3 lg:hidden">
+            <Link
+              href="/contact"
+              className="px-3.5 py-1.5 rounded-lg bg-brand-orange text-white text-xs font-bold sm:hidden"
+            >
+              Quote
+            </Link>
+            <button
+              type="button"
+              onClick={() => setIsOpen(!isOpen)}
+              className="p-2 text-slate-300 hover:text-white rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-orange"
+              aria-expanded={isOpen}
+              aria-label="Toggle navigation menu"
+            >
+              {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
         </div>
       </div>
 
-      {/* Mobile Drawer */}
+      {/* Mobile Menu Drawer */}
       {isOpen && (
-        <div className="md:hidden fixed inset-0 top-[65px] bg-brand-dark/95 backdrop-blur-xl border-t border-brand-border z-40 p-6 flex flex-col justify-between">
-          <nav className="flex flex-col gap-4">
+        <div className="lg:hidden fixed inset-x-0 top-[65px] bg-brand-black/95 backdrop-blur-xl border-b border-white/10 px-6 py-6 shadow-2xl transition-all">
+          <nav aria-label="Mobile Navigation" className="flex flex-col gap-4">
             {NAV_LINKS.map((link) => {
               const isActive = pathname === link.href;
               return (
                 <Link
                   key={link.href}
                   href={link.href}
-                  onClick={() => setIsOpen(false)}
-                  className={`text-lg font-medium p-3 rounded-xl transition-colors ${
+                  className={`text-base font-semibold py-2 px-3 rounded-xl transition-colors flex items-center justify-between ${
                     isActive
-                      ? "bg-brand-surface text-brand-orange font-semibold"
-                      : "text-slate-200 hover:bg-brand-surface hover:text-white"
+                      ? "bg-brand-orange text-white"
+                      : "text-slate-200 hover:bg-white/5"
                   }`}
                 >
-                  {link.label}
+                  <span className="flex items-center gap-2">
+                    {link.isSpecial && <Film className="w-4 h-4 text-brand-orange" />}
+                    <span>{link.label}</span>
+                  </span>
+                  {link.isSpecial && (
+                    <span className="text-[10px] font-bold px-2 py-0.5 bg-brand-orange text-white rounded-full">
+                      Studio
+                    </span>
+                  )}
                 </Link>
               );
             })}
-          </nav>
 
-          <div className="pt-6 border-t border-brand-border space-y-4">
-            <div className="flex items-center gap-2 text-xs text-slate-400">
-              <ShieldCheck className="w-4 h-4 text-emerald-400" />
-              <span>UK Registered Co. #13798421 • 100% Online Agency</span>
+            <div className="pt-4 border-t border-white/10 flex flex-col gap-3">
+              <Link
+                href="/contact"
+                className="w-full py-3.5 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-bold text-sm text-center shadow-lg transition-colors flex items-center justify-center gap-2"
+              >
+                <span>Launch Quotation Wizard</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+              <p className="text-center text-xs text-slate-400">
+                BIGBEN Designs Limited • Registered in England No. 13798421
+              </p>
             </div>
-            <Link
-              href="/contact"
-              onClick={() => setIsOpen(false)}
-              className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-center font-semibold text-white bg-brand-orange hover:bg-brand-orangeHover shadow-lg"
-            >
-              <span>Get a Quote</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
+          </nav>
         </div>
       )}
     </header>

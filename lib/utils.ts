@@ -12,3 +12,4 @@ export function formatCurrency(amount: number, currency: string = "GBP"): string
     maximumFractionDigits: 0,
   }).format(amount);
 }
+

@@ -95,3 +95,4 @@ Each candidate library and framework was evaluated against strict criteria:
 }
 ```
 *(Dependencies will be installed and version-locked via `package.json`.)*
+

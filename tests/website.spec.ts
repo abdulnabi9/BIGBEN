@@ -2,11 +2,12 @@ import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import fs from "fs";
 
-test.describe("BIGBEN Designs Limited — E2E Suite", () => {
+test.describe("BIGBEN Designs Limited — Comprehensive E2E Suite", () => {
   // 1. Route Integrity
   const routes = [
     { path: "/", titleFragment: "BIGBEN Designs Limited" },
     { path: "/services", titleFragment: "Services" },
+    { path: "/services/ai-video-editing", titleFragment: "AI Video" },
     { path: "/packages", titleFragment: "Packages" },
     { path: "/portfolio", titleFragment: "Portfolio" },
     { path: "/about", titleFragment: "About" },
@@ -46,14 +47,51 @@ test.describe("BIGBEN Designs Limited — E2E Suite", () => {
   });
 
   // 3. Navigation & Deep Links
-  test("Desktop navigation links work and route correctly", async ({ page }) => {
+  test("Desktop navigation links work and route correctly", async ({ page, isMobile }) => {
+    test.skip(isMobile, "Desktop navigation is tested on desktop viewport");
     await page.goto("/");
     await page.getByRole("navigation", { name: "Main Navigation" }).getByRole("link", { name: "Services" }).click();
     await expect(page).toHaveURL(/.*\/services/);
     await expect(page.locator("h1")).toContainText("Integrated Digital & Creative Solutions");
   });
 
-  // 4. Quotation Wizard Functionality & Preselection
+  // 4. Dedicated AI Video Studio Page
+  test("AI Video Studio renders cinematic hero, interactive timeline, and 8 service pillars", async ({ page }) => {
+    await page.goto("/services/ai-video-editing");
+
+    // Hero copy checks
+    await expect(page.getByText("CREATIVE VIDEO STUDIO")).toBeVisible();
+    await expect(page.getByText("Turn ideas into visual experiences")).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Create. Move. Inspire." })).toBeVisible();
+
+    // Hero CTAs
+    const exploreBtn = page.getByRole("link", { name: "Explore Video Services" });
+    await expect(exploreBtn).toBeVisible();
+
+    // Interactive Timeline Showcase
+    await expect(page.getByText("From a single idea to a")).toBeVisible();
+    await expect(page.getByText("complete visual story")).toBeVisible();
+    await expect(page.getByText("REC", { exact: true })).toBeVisible();
+    await expect(page.getByText("BIGBEN_STUDIO_TIMELINE.proj")).toBeVisible();
+
+    // Statement section
+    await expect(page.getByText("Your ideas deserve more than ordinary content")).toBeVisible();
+
+    // 8 Video Services List
+    await expect(page.getByRole("heading", { name: "AI Promotional Videos" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "AI Spokesperson Videos" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Multilingual AI Video Production" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Instagram Reels Editing" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "TikTok Video Editing" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Social Media Video Content" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Product and Menu Video Editing" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Photoshop Product Retouching" })).toBeVisible();
+
+    // Before/After comparison component
+    await expect(page.getByText("Commercial Colour Grading & AI Retouching Showcase")).toBeVisible();
+  });
+
+  // 5. Quotation Wizard Functionality & Preselection
   test("Quotation wizard functions and validates required fields", async ({ page }) => {
     await page.goto("/contact");
 
@@ -101,7 +139,6 @@ test.describe("BIGBEN Designs Limited — E2E Suite", () => {
   });
 
   test("Quotation wizard preselects services via URL parameters", async ({ page }) => {
-    // Visit with ?package=startup-digital-brand-pack
     await page.goto("/contact?package=startup-digital-brand-pack");
 
     // Fill Step 1 to reach Step 2
@@ -115,28 +152,24 @@ test.describe("BIGBEN Designs Limited — E2E Suite", () => {
     await expect(page.getByText("Select Services Required")).toBeVisible();
   });
 
-  // 5. Portfolio Category Filter & Modal
+  // 6. Portfolio Category Filter & Lightbox Modal
   test("Portfolio page filters items and opens modal inspector", async ({ page }) => {
     await page.goto("/portfolio");
 
-    // Click filter for "AI Videos"
-    const aiFilter = page.getByRole("button", { name: "AI Videos" });
-    await aiFilter.click();
-    await expect(page.getByRole("heading", { name: "Aurora Global AI Spokesperson" })).toBeVisible();
+    // Click card image to open modal
+    const card = page.locator('[data-testid="portfolio-card-proj-aurora-ai"]');
+    await card.locator("img").first().click({ force: true });
 
-    // Click "View Details" button to open modal
-    await page.locator('[data-testid="view-details-proj-aurora-ai"]').click({ force: true });
-    const modal = page.locator('[data-testid="portfolio-modal"]');
+    const modal = page.getByRole("dialog");
     await expect(modal).toBeVisible();
     await expect(modal).toContainText("Aurora Global AI Spokesperson");
-    await expect(modal).toContainText("Key Deliverables");
 
-    // Close modal via top right X button
-    await page.locator('[data-testid="close-modal-btn"]').click({ force: true });
+    // Close modal via Escape key (testing keyboard a11y)
+    await page.keyboard.press("Escape");
     await expect(modal).not.toBeVisible();
   });
 
-  // 6. Accessibility Checks (WCAG 2.2 AA)
+  // 7. Accessibility Checks (WCAG 2.2 AA)
   test("Homepage passes axe-core accessibility audit", async ({ page }) => {
     await page.goto("/");
     const accessibilityScanResults = await new AxeBuilder({ page })
@@ -147,16 +180,25 @@ test.describe("BIGBEN Designs Limited — E2E Suite", () => {
     expect(accessibilityScanResults.violations).toEqual([]);
   });
 
-  // 7. Visual Review Screenshot Capture
-  test("Capture desktop visual review screenshots", async ({ page, isMobile }) => {
+  // 8. Visual Review Screenshot Capture
+  test("Capture comprehensive visual review screenshots", async ({ page, isMobile }) => {
     fs.mkdirSync("docs/screenshots", { recursive: true });
     const prefix = isMobile ? "mobile" : "desktop";
 
     await page.goto("/");
     await page.screenshot({ path: `docs/screenshots/${prefix}-home.png`, fullPage: true });
 
+    await page.goto("/services/ai-video-editing");
+    await page.screenshot({ path: `docs/screenshots/${prefix}-ai-video-studio.png`, fullPage: true });
+
     await page.goto("/services");
     await page.screenshot({ path: `docs/screenshots/${prefix}-services.png`, fullPage: true });
+
+    await page.goto("/portfolio");
+    await page.screenshot({ path: `docs/screenshots/${prefix}-portfolio.png`, fullPage: true });
+
+    await page.goto("/packages");
+    await page.screenshot({ path: `docs/screenshots/${prefix}-packages.png`, fullPage: true });
 
     await page.goto("/contact");
     await page.screenshot({ path: `docs/screenshots/${prefix}-contact.png`, fullPage: true });

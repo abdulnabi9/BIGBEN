@@ -25,3 +25,4 @@ This project is the official website for **BIGBEN Designs Limited** (`https://bi
    - Use Lucide icons consistently.
    - Zod validation for both client and API route handlers.
    - Adhere strictly to WCAG 2.2 AA accessibility standards.
+

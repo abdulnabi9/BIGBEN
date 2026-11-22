@@ -107,6 +107,27 @@ export default function ServicesPage() {
                   </Link>
                 </div>
 
+                {/* Specialist AI Studio Banner */}
+                {cat.slug === "ai-video-growth" && (
+                  <div className="p-5 rounded-2xl bg-gradient-to-r from-blue-950/60 to-brand-navy border border-brand-primary/40 text-blue-200 text-xs sm:text-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xl">
+                    <div className="flex items-center gap-3">
+                      <Sparkles className="w-5 h-5 text-brand-orange shrink-0" />
+                      <div>
+                        <strong className="text-white block font-semibold">
+                          SPECIALIST CREATIVE VIDEO SUITE AVAILABLE:
+                        </strong>
+                        Explore our dark cinematic hero, multi-track video timeline, 8 production pillars, and interactive before/after colour grading.
+                      </div>
+                    </div>
+                    <Link
+                      href="/services/ai-video-editing"
+                      className="px-5 py-2.5 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-bold text-xs shrink-0 self-start sm:self-auto transition-all shadow-[0_0_15px_rgba(255,101,31,0.3)]"
+                    >
+                      Open AI Video Studio →
+                    </Link>
+                  </div>
+                )}
+
                 {/* Print-Ready Disclaimer Banner for Graphic Design Category */}
                 {isGraphicDesign && (
                   <div className="p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-amber-200 text-xs sm:text-sm flex items-start gap-3">
@@ -211,3 +232,4 @@ export default function ServicesPage() {
     </div>
   );
 }
+

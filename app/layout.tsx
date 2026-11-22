@@ -1,10 +1,24 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Instrument_Sans, Instrument_Serif, Inter } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CookieBanner } from "@/components/layout/CookieBanner";
 import { OrganizationJsonLd } from "@/components/seo/JsonLd";
+
+const instrumentSans = Instrument_Sans({
+  subsets: ["latin"],
+  variable: "--font-instrument-sans",
+  display: "swap",
+});
+
+const instrumentSerif = Instrument_Serif({
+  subsets: ["latin"],
+  weight: "400",
+  style: ["normal", "italic"],
+  variable: "--font-instrument-serif",
+  display: "swap",
+});
 
 const inter = Inter({
   subsets: ["latin"],
@@ -13,7 +27,7 @@ const inter = Inter({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#070B14",
+  themeColor: "#050505",
   width: "device-width",
   initialScale: 1,
 };
@@ -87,11 +101,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en-GB" className={inter.variable}>
+    <html lang="en-GB" className={`${instrumentSans.variable} ${instrumentSerif.variable} ${inter.variable}`}>
       <head>
         <OrganizationJsonLd />
       </head>
-      <body className="bg-brand-dark text-slate-100 flex flex-col min-h-screen antialiased">
+      <body className="bg-brand-black text-white flex flex-col min-h-screen antialiased">
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 z-50 px-4 py-2 bg-brand-orange text-white font-bold rounded-lg shadow-lg"
@@ -108,3 +122,4 @@ export default function RootLayout({
     </html>
   );
 }
+

@@ -34,3 +34,4 @@ app/
 - [ ] Route Handlers must validate incoming request payloads with Zod and sanitize headers.
 - [ ] Centralize reusable static content in `data/` instead of hardcoding text into page components.
 - [ ] Pass `npm run build` and `npx tsc --noEmit` without warnings or type errors.
+

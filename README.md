@@ -90,3 +90,4 @@ npm run test:e2e
 - **Quality Assurance & Testing Report:** [`docs/qa-report.md`](docs/qa-report.md)
 - **Production Deployment & Hosting Blueprint:** [`docs/deployment-guide.md`](docs/deployment-guide.md)
 - **Workspace Engineering Constraints:** [`AGENTS.md`](AGENTS.md)
+

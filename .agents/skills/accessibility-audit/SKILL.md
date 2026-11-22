@@ -18,3 +18,4 @@ Target: **WCAG 2.2 Level AA**.
 
 ## 3. Automated Tooling
 - Test with `@axe-core/playwright` across all primary routes (`/`, `/services`, `/packages`, `/portfolio`, `/about`, `/contact`, `/privacy-policy`).
+

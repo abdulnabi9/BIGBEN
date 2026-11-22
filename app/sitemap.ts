@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     "",
     "/services",
+    "/services/ai-video-editing",
     "/packages",
     "/portfolio",
     "/about",
@@ -23,3 +24,4 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: route === "" ? 1.0 : route === "/services" || route === "/contact" || route === "/packages" ? 0.9 : 0.7,
   }));
 }
+

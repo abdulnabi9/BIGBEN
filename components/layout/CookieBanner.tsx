@@ -38,11 +38,11 @@ export function CookieBanner() {
           <p className="leading-relaxed">
             We use essential cookies to ensure our quotation calculator and site function smoothly. We do not use intrusive tracking cookies.
             Read our{" "}
-            <Link href="/cookies" className="text-brand-orange hover:underline">
+            <Link href="/cookies" className="text-brand-orange underline hover:text-white">
               Cookie Policy
             </Link>{" "}
             and{" "}
-            <Link href="/privacy-policy" className="text-brand-orange hover:underline">
+            <Link href="/privacy-policy" className="text-brand-orange underline hover:text-white">
               Privacy Policy
             </Link>.
           </p>
@@ -75,3 +75,4 @@ export function CookieBanner() {
     </aside>
   );
 }
+

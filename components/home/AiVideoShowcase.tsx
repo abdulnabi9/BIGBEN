@@ -63,17 +63,17 @@ export function AiVideoShowcase() {
 
             <div className="pt-4 flex flex-col sm:flex-row items-center gap-4">
               <Link
-                href="/contact?service=ai-video"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-brand-orange hover:bg-brand-orangeHover text-white font-bold text-sm transition-all shadow-lg"
+                href="/services/ai-video-editing"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-brand-orange hover:bg-brand-orangeHover text-white font-bold text-sm transition-all shadow-[0_0_20px_rgba(255,101,31,0.35)]"
               >
-                <span>Request AI Video Quote</span>
+                <span>Launch Creative Video Studio</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
-                href="/packages"
+                href="/contact?service=ai-video"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-brand-surface border border-brand-border text-slate-300 hover:text-white text-sm font-semibold transition-colors"
               >
-                <span>View Monthly Video Packs</span>
+                <span>Request AI Video Quote</span>
               </Link>
             </div>
           </div>
@@ -122,3 +122,4 @@ export function AiVideoShowcase() {
     </section>
   );
 }
+

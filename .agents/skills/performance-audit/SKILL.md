@@ -16,3 +16,4 @@ description: Core Web Vitals optimization, image compression, and bundle minimiz
 - Preload priority hero assets (`priority={true}`).
 - Ensure all images specify responsive `sizes` attribute and are served in modern AVIF/WebP formats.
 - Avoid bulky external dependencies. Verify zero duplicate bundles.
+

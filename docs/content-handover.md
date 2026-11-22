@@ -92,3 +92,4 @@ Once files are copied into the matching folder, open `data/portfolio.ts` and add
 ```
 
 The portfolio page, home page featured section, and category filters will automatically update without any code modifications.
+

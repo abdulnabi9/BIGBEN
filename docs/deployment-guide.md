@@ -104,3 +104,4 @@ To ensure reliable delivery of quotation emails to `hello@bigbendesigns.co.uk`:
 If an unexpected production issue arises:
 - **Instant Rollback:** In Vercel &rarr; Deployments, find the previous stable deployment and click **Rollback**. Vercel cuts over traffic globally in less than 3 seconds without rebuilding.
 - **Git Branch Protection:** Ensure `main` requires branch checks (`npm run build`, `npx tsc --noEmit`) before merging.
+

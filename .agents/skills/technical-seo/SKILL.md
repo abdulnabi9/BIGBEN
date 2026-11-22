@@ -27,3 +27,4 @@ Target queries include:
 - [ ] Configure complete OpenGraph and Twitter card metadata with fallback sharing image.
 - [ ] Ensure strict single H1 per page with logical H2/H3 nesting.
 - [ ] Semantic HTML tags (`<header>`, `<main>`, `<nav>`, `<article>`, `<section>`, `<footer>`).
+

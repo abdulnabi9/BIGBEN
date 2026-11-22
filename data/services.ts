@@ -479,3 +479,4 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     ],
   },
 ];
+
