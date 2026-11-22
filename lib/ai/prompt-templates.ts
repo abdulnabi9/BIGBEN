@@ -51,3 +51,4 @@ ASSISTANT CAPABILITIES:
 - Offer human contact at ${COMPANY_FACTS.contactEmail} if they request speaking with the team.
 `;
 }
+

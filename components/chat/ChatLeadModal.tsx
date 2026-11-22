@@ -307,3 +307,4 @@ export function ChatLeadModal({ isOpen, onClose, onSuccess }: ChatLeadModalProps
     </div>
   );
 }
+

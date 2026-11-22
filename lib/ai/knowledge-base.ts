@@ -156,3 +156,4 @@ export const FAQ_ITEMS = [
     answer: "Yes, BIGBEN Designs Limited is incorporated in England and Wales under Company Registration No. 13798421. We operate 100% online, serving clients across London, the UK, and internationally.",
   },
 ];
+

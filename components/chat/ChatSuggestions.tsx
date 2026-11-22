@@ -57,3 +57,4 @@ export function ChatSuggestions({ onSelect }: ChatSuggestionsProps) {
     </div>
   );
 }
+

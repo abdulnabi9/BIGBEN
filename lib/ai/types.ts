@@ -56,3 +56,4 @@ export interface RateLimitStatus {
   reset: number;
   error?: string;
 }
+
