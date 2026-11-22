@@ -36,3 +36,4 @@ Award-winning digital experiences cannot merely shrink desktop layouts down to m
 - Test landscape and portrait orientations on mobile.
 - Verify 200% browser zoom compliance without text clipping or button overlap.
 - Check tap targets on mobile viewports: minimum 44px height and width.
+

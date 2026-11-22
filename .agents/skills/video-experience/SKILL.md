@@ -107,3 +107,4 @@ export function CinematicVideo({ src, poster, className }: CinematicVideoProps) 
 3. **Save-Data Header & Network Sensitivity:** Disable video autoplay if `navigator.connection?.saveData === true`.
 4. **Poster Fallback:** Every video must have an optimized, high-fidelity poster image that displays immediately.
 5. **Clean Up Resources:** Destroy all HLS instances on unmount to prevent memory leaks.
+

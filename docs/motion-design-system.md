@@ -72,3 +72,4 @@ In compliance with WCAG 2.2 AA (Criterion 2.2.2 & 2.3.3):
   - Playhead auto-animation is paused.
   - Scale and translate animations collapse to instantaneous zero-duration opacity transitions.
   - Video background auto-play is halted with static poster fallback displayed.
+

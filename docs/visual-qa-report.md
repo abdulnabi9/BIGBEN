@@ -88,3 +88,4 @@ Full-height visual snapshot captures generated during the test run:
 - **Pass 3:** Fixed WCAG 2.2 `link-in-text-block` accessibility violation in `CookieBanner.tsx` by introducing persistent underlines.
 - **Pass 4:** Enhanced portfolio lightbox dialog with keyboard `Escape` listener for screen-reader and power-user ergonomics.
 - **Pass 5:** Added responsive art direction fallback for mobile timeline viewports so track labels remain legible with horizontal scroll.
+

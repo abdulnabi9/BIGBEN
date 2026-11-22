@@ -58,3 +58,4 @@ This skill adapts the principles of the MotionSites open-source design methodolo
    - Eliminate text orphan lines on mobile headings.
    - Verify video playhead synchronization and timeline responsiveness.
    - Re-run until zero layout regressions remain.
+

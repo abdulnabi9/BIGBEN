@@ -52,3 +52,4 @@ line-height: 1.6;
 ### C. 4-Step Quotation Wizard
 - **Desktop:** Step progress indicators with horizontal connector bars.
 - **Mobile:** Step indicators wrap cleanly into compact numbered pill indicators, preserving tap targets and form legibility.
+

@@ -40,3 +40,4 @@ This skill provides guidelines and patterns for crafting award-level cinematic u
 ## 3. High-Contrast Accessible CTAs
 - **Primary CTA:** Vibrant Orange (`#FF651F`) with hover state `#EA580C`, white bold text, and subtle glow shadow (`shadow-[0_0_25px_rgba(255,101,31,0.35)]`).
 - **Secondary CTA:** Frosted glass pill with subtle white border and crisp text contrast (`text-white hover:bg-white/10`).
+

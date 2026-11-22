@@ -50,3 +50,4 @@ sequenceDiagram
 2. **IntersectionObserver Pausing:** Any video out of the active viewport has its playback suspended to conserve client device memory, GPU cycles, and battery life.
 3. **Data-Saver Consideration:** If the browser reports `navigator.connection?.saveData === true`, heavy background streaming is disabled in favor of static WebP images.
 4. **Lifecycle Resource Cleanup:** When navigating between routes, all HLS instances call `.destroy()` in the `useEffect` cleanup return to prevent lingering network buffer consumption.
+

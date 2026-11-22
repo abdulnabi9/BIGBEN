@@ -39,3 +39,4 @@
 - **Instrument Sans:** OFL (SIL Open Font License 1.1) by Instrument & Brains, freely usable for commercial products.
 - **Instrument Serif:** OFL (SIL Open Font License 1.1) by Instrument, freely usable for commercial products.
 - **Inter:** OFL (SIL Open Font License 1.1) by Rasmus Andersson, freely usable for commercial products.
+
