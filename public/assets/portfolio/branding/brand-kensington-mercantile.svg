@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+    <defs>
+      <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#0B1120" />
+        <stop offset="50%" stop-color="#111827" />
+        <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.25" />
+      </linearGradient>
+      <radialGradient id="glow" cx="50%" cy="30%" r="60%">
+        <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.3" />
+        <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+    <rect width="1200" height="800" fill="url(#bg)"/>
+    <rect width="1200" height="800" fill="url(#glow)"/>
+    <rect x="60" y="60" width="1080" height="680" rx="16" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+    <circle cx="100" cy="100" r="6" fill="#EF4444"/>
+    <circle cx="120" cy="100" r="6" fill="#F59E0B"/>
+    <circle cx="140" cy="100" r="6" fill="#10B981"/>
+    <text x="600" y="340" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="700" text-anchor="middle">Kensington Mercantile</text>
+    <rect x="450" y="380" width="300" height="36" rx="18" fill="rgba(255,255,255,0.06)" stroke="#4F46E5" stroke-width="1.5"/>
+    <text x="600" y="404" fill="#4F46E5" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1">BRAND IDENTITY KIT</text>
+    <text x="600" y="480" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="20" text-anchor="middle">BIGBEN Designs — Demonstration Asset</text>
+    <text x="600" y="520" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="14" text-anchor="middle">Awaiting live asset handover from Aisha (Creative Team)</text>
+    <text x="600" y="700" fill="rgba(255,255,255,0.2)" font-family="system-ui, -apple-system, sans-serif" font-size="14" text-anchor="middle">bigbendesigns.co.uk</text>
+  </svg>
