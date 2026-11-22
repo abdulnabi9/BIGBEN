@@ -88,7 +88,7 @@ export function Navbar() {
           <div className="flex items-center gap-3 lg:hidden">
             <Link
               href="/contact"
-              className="px-3.5 py-1.5 rounded-lg bg-brand-orange text-white text-xs font-bold sm:hidden"
+              className="px-3.5 py-2 min-h-[44px] flex items-center justify-center rounded-lg bg-brand-orange text-white text-xs font-bold sm:hidden"
             >
               Quote
             </Link>

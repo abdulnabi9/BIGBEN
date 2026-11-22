@@ -53,7 +53,7 @@ export function PortfolioGallery() {
               key={cat.id}
               type="button"
               onClick={() => setActiveCategory(cat.id as PortfolioCategory)}
-              className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition-all ${
+              className={`px-4 py-2.5 min-h-[42px] flex items-center rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition-all ${
                 isActive
                   ? "bg-brand-orange text-white shadow-lg shadow-brand-orange/30 scale-105"
                   : "bg-brand-navy hover:bg-brand-surfaceDark text-slate-300 border border-white/10"

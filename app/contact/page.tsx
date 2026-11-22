@@ -45,12 +45,12 @@ export default function ContactPage() {
               </h2>
               <a
                 href="mailto:hello@bigbendesigns.co.uk"
-                className="inline-flex items-center gap-3 text-lg font-bold text-white hover:text-brand-orange transition-colors"
+                className="inline-flex items-center gap-2.5 text-sm sm:text-base md:text-lg font-bold text-white hover:text-brand-orange transition-colors max-w-full overflow-hidden"
               >
-                <div className="p-2.5 rounded-xl bg-brand-card text-brand-orange border border-brand-border">
+                <div className="p-2.5 rounded-xl bg-brand-card text-brand-orange border border-brand-border shrink-0">
                   <Mail className="w-5 h-5" />
                 </div>
-                <span>hello@bigbendesigns.co.uk</span>
+                <span className="truncate">hello@bigbendesigns.co.uk</span>
               </a>
 
               <div className="pt-3 border-t border-brand-border/60 space-y-2 text-xs text-slate-400">

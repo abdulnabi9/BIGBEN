@@ -1,0 +1,2974 @@
+{
+  "findings": [
+    {
+      "viewport": "mobile-320",
+      "dimensions": "320x640",
+      "route": "/",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "View Complete Portfolio",
+          "width": 185,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Get This Package",
+          "width": 236,
+          "height": 36
+        },
+        {
+          "tag": "a",
+          "text": "Get This Package",
+          "width": 238,
+          "height": 38
+        },
+        {
+          "tag": "a",
+          "text": "Get This Package",
+          "width": 238,
+          "height": 38
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-320_home.png"
+    },
+    {
+      "viewport": "mobile-320",
+      "dimensions": "320x640",
+      "route": "/services",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 172,
+          "height": 30
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Social Media Growth",
+          "width": 206,
+          "height": 30
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 196,
+          "height": 30
+        },
+        {
+          "tag": "a",
+          "text": "SEO & Digital Visibility",
+          "width": 155,
+          "height": 30
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-320_services.png"
+    },
+    {
+      "viewport": "mobile-320",
+      "dimensions": "320x640",
+      "route": "/services/ai-video-editing",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "button",
+          "text": "Pause timeline demo",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "tag": "button",
+          "text": "Reset timeline playhead",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "tag": "button",
+          "text": "AI Executive Spokesperson",
+          "width": 169,
+          "height": 38
+        },
+        {
+          "tag": "button",
+          "text": "3D Product Motion Renders",
+          "width": 163,
+          "height": 38
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 403 ()"
+      ],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-320_services-ai-video-editing.png"
+    },
+    {
+      "viewport": "mobile-320",
+      "dimensions": "320x640",
+      "route": "/packages",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "Build a custom quote →",
+          "width": 228,
+          "height": 31
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 288,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-320_packages.png"
+    },
+    {
+      "viewport": "mobile-320",
+      "dimensions": "320x640",
+      "route": "/portfolio",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 288,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 164,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-320_portfolio.png"
+    },
+    {
+      "viewport": "mobile-320",
+      "dimensions": "320x640",
+      "route": "/about",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 288,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 164,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-320_about.png"
+    },
+    {
+      "viewport": "mobile-320",
+      "dimensions": "320x640",
+      "route": "/contact",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "button",
+          "text": "Continue",
+          "width": 124,
+          "height": 36
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 288,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-320_contact.png"
+    },
+    {
+      "viewport": "mobile-320",
+      "dimensions": "320x640",
+      "route": "/privacy-policy",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 288,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 164,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-320_privacy-policy.png"
+    },
+    {
+      "viewport": "mobile-320",
+      "dimensions": "320x640",
+      "route": "/terms",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 288,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 164,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-320_terms.png"
+    },
+    {
+      "viewport": "mobile-320",
+      "dimensions": "320x640",
+      "route": "/cookies",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 288,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 164,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-320_cookies.png"
+    },
+    {
+      "viewport": "mobile-375",
+      "dimensions": "375x812",
+      "route": "/",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "Explore Web & App Development",
+          "width": 244,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Explore Graphic & Print-Ready ",
+          "width": 273,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Explore SEO & Digital Visibili",
+          "width": 225,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Explore CV & Career Transforma",
+          "width": 263,
+          "height": 20
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-375_home.png"
+    },
+    {
+      "viewport": "mobile-375",
+      "dimensions": "375x812",
+      "route": "/services",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 172,
+          "height": 30
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Social Media Growth",
+          "width": 206,
+          "height": 30
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 196,
+          "height": 30
+        },
+        {
+          "tag": "a",
+          "text": "SEO & Digital Visibility",
+          "width": 155,
+          "height": 30
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-375_services.png"
+    },
+    {
+      "viewport": "mobile-375",
+      "dimensions": "375x812",
+      "route": "/services/ai-video-editing",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "button",
+          "text": "Pause timeline demo",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "tag": "button",
+          "text": "Reset timeline playhead",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "tag": "button",
+          "text": "AI Executive Spokesperson",
+          "width": 169,
+          "height": 38
+        },
+        {
+          "tag": "button",
+          "text": "3D Product Motion Renders",
+          "width": 163,
+          "height": 38
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 403 ()"
+      ],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-375_services-ai-video-editing.png"
+    },
+    {
+      "viewport": "mobile-375",
+      "dimensions": "375x812",
+      "route": "/packages",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "Build a custom quote →",
+          "width": 133,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 343,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-375_packages.png"
+    },
+    {
+      "viewport": "mobile-375",
+      "dimensions": "375x812",
+      "route": "/portfolio",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 343,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 164,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-375_portfolio.png"
+    },
+    {
+      "viewport": "mobile-375",
+      "dimensions": "375x812",
+      "route": "/about",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 343,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 164,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-375_about.png"
+    },
+    {
+      "viewport": "mobile-375",
+      "dimensions": "375x812",
+      "route": "/contact",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "button",
+          "text": "Continue",
+          "width": 124,
+          "height": 36
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 343,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-375_contact.png"
+    },
+    {
+      "viewport": "mobile-375",
+      "dimensions": "375x812",
+      "route": "/privacy-policy",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 343,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 164,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-375_privacy-policy.png"
+    },
+    {
+      "viewport": "mobile-375",
+      "dimensions": "375x812",
+      "route": "/terms",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 343,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 164,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-375_terms.png"
+    },
+    {
+      "viewport": "mobile-375",
+      "dimensions": "375x812",
+      "route": "/cookies",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 343,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 164,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-375_cookies.png"
+    },
+    {
+      "viewport": "mobile-430",
+      "dimensions": "430x932",
+      "route": "/",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 430,
+        "scrollWidth": 430,
+        "bodyScrollWidth": 430,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "Explore Web & App Development",
+          "width": 244,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Explore AI Video & Social Medi",
+          "width": 285,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Explore Graphic & Print-Ready ",
+          "width": 273,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Explore SEO & Digital Visibili",
+          "width": 225,
+          "height": 20
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-430_home.png"
+    },
+    {
+      "viewport": "mobile-430",
+      "dimensions": "430x932",
+      "route": "/services",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 430,
+        "scrollWidth": 430,
+        "bodyScrollWidth": 430,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 172,
+          "height": 30
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Social Media Growth",
+          "width": 206,
+          "height": 30
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 196,
+          "height": 30
+        },
+        {
+          "tag": "a",
+          "text": "SEO & Digital Visibility",
+          "width": 155,
+          "height": 30
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-430_services.png"
+    },
+    {
+      "viewport": "mobile-430",
+      "dimensions": "430x932",
+      "route": "/services/ai-video-editing",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 430,
+        "scrollWidth": 430,
+        "bodyScrollWidth": 430,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "button",
+          "text": "Pause timeline demo",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "tag": "button",
+          "text": "Reset timeline playhead",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "tag": "a",
+          "text": "Quote This",
+          "width": 91,
+          "height": 28
+        },
+        {
+          "tag": "button",
+          "text": "AI Executive Spokesperson",
+          "width": 169,
+          "height": 38
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 403 ()"
+      ],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-430_services-ai-video-editing.png"
+    },
+    {
+      "viewport": "mobile-430",
+      "dimensions": "430x932",
+      "route": "/packages",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 430,
+        "scrollWidth": 430,
+        "bodyScrollWidth": 430,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "Build a custom quote →",
+          "width": 133,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 398,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-430_packages.png"
+    },
+    {
+      "viewport": "mobile-430",
+      "dimensions": "430x932",
+      "route": "/portfolio",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 430,
+        "scrollWidth": 430,
+        "bodyScrollWidth": 430,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 398,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 164,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-430_portfolio.png"
+    },
+    {
+      "viewport": "mobile-430",
+      "dimensions": "430x932",
+      "route": "/about",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 430,
+        "scrollWidth": 430,
+        "bodyScrollWidth": 430,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 398,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 164,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-430_about.png"
+    },
+    {
+      "viewport": "mobile-430",
+      "dimensions": "430x932",
+      "route": "/contact",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 430,
+        "scrollWidth": 430,
+        "bodyScrollWidth": 430,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "button",
+          "text": "Continue",
+          "width": 124,
+          "height": 36
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 398,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-430_contact.png"
+    },
+    {
+      "viewport": "mobile-430",
+      "dimensions": "430x932",
+      "route": "/privacy-policy",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 430,
+        "scrollWidth": 430,
+        "bodyScrollWidth": 430,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 398,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 164,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-430_privacy-policy.png"
+    },
+    {
+      "viewport": "mobile-430",
+      "dimensions": "430x932",
+      "route": "/terms",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 430,
+        "scrollWidth": 430,
+        "bodyScrollWidth": 430,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 398,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 164,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-430_terms.png"
+    },
+    {
+      "viewport": "mobile-430",
+      "dimensions": "430x932",
+      "route": "/cookies",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 430,
+        "scrollWidth": 430,
+        "bodyScrollWidth": 430,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 398,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 141,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 139,
+          "height": 15
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 164,
+          "height": 15
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/mobile-430_cookies.png"
+    },
+    {
+      "viewport": "tablet-768",
+      "dimensions": "768x1024",
+      "route": "/",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 768,
+        "scrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "Explore Web & App Development",
+          "width": 244,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Explore Graphic & Print-Ready ",
+          "width": 273,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Explore SEO & Digital Visibili",
+          "width": 225,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Explore CV & Career Transforma",
+          "width": 263,
+          "height": 20
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-768_home.png"
+    },
+    {
+      "viewport": "tablet-768",
+      "dimensions": "768x1024",
+      "route": "/services",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 768,
+        "scrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 172,
+          "height": 30
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Social Media Growth",
+          "width": 206,
+          "height": 30
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 196,
+          "height": 30
+        },
+        {
+          "tag": "a",
+          "text": "SEO & Digital Visibility",
+          "width": 155,
+          "height": 30
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-768_services.png"
+    },
+    {
+      "viewport": "tablet-768",
+      "dimensions": "768x1024",
+      "route": "/services/ai-video-editing",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 768,
+        "scrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "button",
+          "text": "Pause timeline demo",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "tag": "button",
+          "text": "Reset timeline playhead",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "tag": "a",
+          "text": "Quote This",
+          "width": 91,
+          "height": 28
+        },
+        {
+          "tag": "button",
+          "text": "AI Executive Spokesperson",
+          "width": 169,
+          "height": 38
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 403 ()"
+      ],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-768_services-ai-video-editing.png"
+    },
+    {
+      "viewport": "tablet-768",
+      "dimensions": "768x1024",
+      "route": "/packages",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 768,
+        "scrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "Build a custom quote →",
+          "width": 228,
+          "height": 31
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 340,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 164,
+          "height": 18
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 162,
+          "height": 18
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-768_packages.png"
+    },
+    {
+      "viewport": "tablet-768",
+      "dimensions": "768x1024",
+      "route": "/portfolio",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 768,
+        "scrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 340,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 164,
+          "height": 18
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 162,
+          "height": 18
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 191,
+          "height": 18
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-768_portfolio.png"
+    },
+    {
+      "viewport": "tablet-768",
+      "dimensions": "768x1024",
+      "route": "/about",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 768,
+        "scrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 340,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 164,
+          "height": 18
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 162,
+          "height": 18
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 191,
+          "height": 18
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-768_about.png"
+    },
+    {
+      "viewport": "tablet-768",
+      "dimensions": "768x1024",
+      "route": "/contact",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 768,
+        "scrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 340,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 164,
+          "height": 18
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 162,
+          "height": 18
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 191,
+          "height": 18
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-768_contact.png"
+    },
+    {
+      "viewport": "tablet-768",
+      "dimensions": "768x1024",
+      "route": "/privacy-policy",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 768,
+        "scrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 340,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 164,
+          "height": 18
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 162,
+          "height": 18
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 191,
+          "height": 18
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-768_privacy-policy.png"
+    },
+    {
+      "viewport": "tablet-768",
+      "dimensions": "768x1024",
+      "route": "/terms",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 768,
+        "scrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 340,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 164,
+          "height": 18
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 162,
+          "height": 18
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 191,
+          "height": 18
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-768_terms.png"
+    },
+    {
+      "viewport": "tablet-768",
+      "dimensions": "768x1024",
+      "route": "/cookies",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 768,
+        "scrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "width": 32,
+          "height": 16
+        },
+        {
+          "tag": "a",
+          "text": "hello@bigbendesigns.co.uk",
+          "width": 340,
+          "height": 20
+        },
+        {
+          "tag": "a",
+          "text": "Web & App Development",
+          "width": 164,
+          "height": 18
+        },
+        {
+          "tag": "a",
+          "text": "AI Video & Spokesperson",
+          "width": 162,
+          "height": 18
+        },
+        {
+          "tag": "a",
+          "text": "Graphic & Print-Ready Design",
+          "width": 191,
+          "height": 18
+        }
+      ],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-768_cookies.png"
+    },
+    {
+      "viewport": "tablet-1024",
+      "dimensions": "1024x1366",
+      "route": "/",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1024,
+        "scrollWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-1024_home.png"
+    },
+    {
+      "viewport": "tablet-1024",
+      "dimensions": "1024x1366",
+      "route": "/services",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1024,
+        "scrollWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-1024_services.png"
+    },
+    {
+      "viewport": "tablet-1024",
+      "dimensions": "1024x1366",
+      "route": "/services/ai-video-editing",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1024,
+        "scrollWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 403 ()"
+      ],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-1024_services-ai-video-editing.png"
+    },
+    {
+      "viewport": "tablet-1024",
+      "dimensions": "1024x1366",
+      "route": "/packages",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1024,
+        "scrollWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-1024_packages.png"
+    },
+    {
+      "viewport": "tablet-1024",
+      "dimensions": "1024x1366",
+      "route": "/portfolio",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1024,
+        "scrollWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-1024_portfolio.png"
+    },
+    {
+      "viewport": "tablet-1024",
+      "dimensions": "1024x1366",
+      "route": "/about",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1024,
+        "scrollWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-1024_about.png"
+    },
+    {
+      "viewport": "tablet-1024",
+      "dimensions": "1024x1366",
+      "route": "/contact",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1024,
+        "scrollWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-1024_contact.png"
+    },
+    {
+      "viewport": "tablet-1024",
+      "dimensions": "1024x1366",
+      "route": "/privacy-policy",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1024,
+        "scrollWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-1024_privacy-policy.png"
+    },
+    {
+      "viewport": "tablet-1024",
+      "dimensions": "1024x1366",
+      "route": "/terms",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1024,
+        "scrollWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-1024_terms.png"
+    },
+    {
+      "viewport": "tablet-1024",
+      "dimensions": "1024x1366",
+      "route": "/cookies",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1024,
+        "scrollWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/tablet-1024_cookies.png"
+    },
+    {
+      "viewport": "laptop-1280",
+      "dimensions": "1280x800",
+      "route": "/",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1280,
+        "scrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/laptop-1280_home.png"
+    },
+    {
+      "viewport": "laptop-1280",
+      "dimensions": "1280x800",
+      "route": "/services",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1280,
+        "scrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/laptop-1280_services.png"
+    },
+    {
+      "viewport": "laptop-1280",
+      "dimensions": "1280x800",
+      "route": "/services/ai-video-editing",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1280,
+        "scrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 403 ()"
+      ],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/laptop-1280_services-ai-video-editing.png"
+    },
+    {
+      "viewport": "laptop-1280",
+      "dimensions": "1280x800",
+      "route": "/packages",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1280,
+        "scrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/laptop-1280_packages.png"
+    },
+    {
+      "viewport": "laptop-1280",
+      "dimensions": "1280x800",
+      "route": "/portfolio",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1280,
+        "scrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/laptop-1280_portfolio.png"
+    },
+    {
+      "viewport": "laptop-1280",
+      "dimensions": "1280x800",
+      "route": "/about",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1280,
+        "scrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/laptop-1280_about.png"
+    },
+    {
+      "viewport": "laptop-1280",
+      "dimensions": "1280x800",
+      "route": "/contact",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1280,
+        "scrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/laptop-1280_contact.png"
+    },
+    {
+      "viewport": "laptop-1280",
+      "dimensions": "1280x800",
+      "route": "/privacy-policy",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1280,
+        "scrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/laptop-1280_privacy-policy.png"
+    },
+    {
+      "viewport": "laptop-1280",
+      "dimensions": "1280x800",
+      "route": "/terms",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1280,
+        "scrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/laptop-1280_terms.png"
+    },
+    {
+      "viewport": "laptop-1280",
+      "dimensions": "1280x800",
+      "route": "/cookies",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1280,
+        "scrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/laptop-1280_cookies.png"
+    },
+    {
+      "viewport": "desktop-1440",
+      "dimensions": "1440x900",
+      "route": "/",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1440_home.png"
+    },
+    {
+      "viewport": "desktop-1440",
+      "dimensions": "1440x900",
+      "route": "/services",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1440_services.png"
+    },
+    {
+      "viewport": "desktop-1440",
+      "dimensions": "1440x900",
+      "route": "/services/ai-video-editing",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 403 ()"
+      ],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1440_services-ai-video-editing.png"
+    },
+    {
+      "viewport": "desktop-1440",
+      "dimensions": "1440x900",
+      "route": "/packages",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1440_packages.png"
+    },
+    {
+      "viewport": "desktop-1440",
+      "dimensions": "1440x900",
+      "route": "/portfolio",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1440_portfolio.png"
+    },
+    {
+      "viewport": "desktop-1440",
+      "dimensions": "1440x900",
+      "route": "/about",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1440_about.png"
+    },
+    {
+      "viewport": "desktop-1440",
+      "dimensions": "1440x900",
+      "route": "/contact",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1440_contact.png"
+    },
+    {
+      "viewport": "desktop-1440",
+      "dimensions": "1440x900",
+      "route": "/privacy-policy",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1440_privacy-policy.png"
+    },
+    {
+      "viewport": "desktop-1440",
+      "dimensions": "1440x900",
+      "route": "/terms",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1440_terms.png"
+    },
+    {
+      "viewport": "desktop-1440",
+      "dimensions": "1440x900",
+      "route": "/cookies",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1440_cookies.png"
+    },
+    {
+      "viewport": "desktop-1920",
+      "dimensions": "1920x1080",
+      "route": "/",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1920,
+        "scrollWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1920_home.png"
+    },
+    {
+      "viewport": "desktop-1920",
+      "dimensions": "1920x1080",
+      "route": "/services",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1920,
+        "scrollWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1920_services.png"
+    },
+    {
+      "viewport": "desktop-1920",
+      "dimensions": "1920x1080",
+      "route": "/services/ai-video-editing",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1920,
+        "scrollWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 403 ()"
+      ],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1920_services-ai-video-editing.png"
+    },
+    {
+      "viewport": "desktop-1920",
+      "dimensions": "1920x1080",
+      "route": "/packages",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1920,
+        "scrollWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1920_packages.png"
+    },
+    {
+      "viewport": "desktop-1920",
+      "dimensions": "1920x1080",
+      "route": "/portfolio",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1920,
+        "scrollWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1920_portfolio.png"
+    },
+    {
+      "viewport": "desktop-1920",
+      "dimensions": "1920x1080",
+      "route": "/about",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1920,
+        "scrollWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1920_about.png"
+    },
+    {
+      "viewport": "desktop-1920",
+      "dimensions": "1920x1080",
+      "route": "/contact",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1920,
+        "scrollWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1920_contact.png"
+    },
+    {
+      "viewport": "desktop-1920",
+      "dimensions": "1920x1080",
+      "route": "/privacy-policy",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1920,
+        "scrollWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1920_privacy-policy.png"
+    },
+    {
+      "viewport": "desktop-1920",
+      "dimensions": "1920x1080",
+      "route": "/terms",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1920,
+        "scrollWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1920_terms.png"
+    },
+    {
+      "viewport": "desktop-1920",
+      "dimensions": "1920x1080",
+      "route": "/cookies",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 1920,
+        "scrollWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/desktop-1920_cookies.png"
+    },
+    {
+      "viewport": "ultrawide-2560",
+      "dimensions": "2560x1440",
+      "route": "/",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 2560,
+        "scrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/ultrawide-2560_home.png"
+    },
+    {
+      "viewport": "ultrawide-2560",
+      "dimensions": "2560x1440",
+      "route": "/services",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 2560,
+        "scrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/ultrawide-2560_services.png"
+    },
+    {
+      "viewport": "ultrawide-2560",
+      "dimensions": "2560x1440",
+      "route": "/services/ai-video-editing",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 2560,
+        "scrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 403 ()"
+      ],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/ultrawide-2560_services-ai-video-editing.png"
+    },
+    {
+      "viewport": "ultrawide-2560",
+      "dimensions": "2560x1440",
+      "route": "/packages",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 2560,
+        "scrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/ultrawide-2560_packages.png"
+    },
+    {
+      "viewport": "ultrawide-2560",
+      "dimensions": "2560x1440",
+      "route": "/portfolio",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 2560,
+        "scrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/ultrawide-2560_portfolio.png"
+    },
+    {
+      "viewport": "ultrawide-2560",
+      "dimensions": "2560x1440",
+      "route": "/about",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 2560,
+        "scrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/ultrawide-2560_about.png"
+    },
+    {
+      "viewport": "ultrawide-2560",
+      "dimensions": "2560x1440",
+      "route": "/contact",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 2560,
+        "scrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/ultrawide-2560_contact.png"
+    },
+    {
+      "viewport": "ultrawide-2560",
+      "dimensions": "2560x1440",
+      "route": "/privacy-policy",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 2560,
+        "scrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/ultrawide-2560_privacy-policy.png"
+    },
+    {
+      "viewport": "ultrawide-2560",
+      "dimensions": "2560x1440",
+      "route": "/terms",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 2560,
+        "scrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/ultrawide-2560_terms.png"
+    },
+    {
+      "viewport": "ultrawide-2560",
+      "dimensions": "2560x1440",
+      "route": "/cookies",
+      "status": 200,
+      "hasOverflow": false,
+      "overflowData": {
+        "docWidth": 2560,
+        "scrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "hasOverflow": false,
+        "offending": []
+      },
+      "smallTouchTargets": [],
+      "a11yViolationCount": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshotPath": "docs/screenshots/audit/ultrawide-2560_cookies.png"
+    }
+  ],
+  "axeViolationsMap": [],
+  "zoomOverflow": false
+}
