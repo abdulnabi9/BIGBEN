@@ -126,7 +126,7 @@ export default function AboutPage() {
         {/* Statutory & Location Notice */}
         <div className="p-8 rounded-3xl bg-brand-surface/80 border border-brand-border space-y-4">
           <div className="flex items-center gap-2 text-white font-bold text-lg">
-            <ShieldCheck className="w-5 h-5 text-emerald-400" />
+            <ShieldCheck className="w-5 h-5 text-brand-azure" />
             <span>Corporate Governance &amp; Registered Details</span>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-300">
@@ -150,7 +150,7 @@ export default function AboutPage() {
                 <br />
                 Flat 50, New Bell House, 4 Earl Haig Close, Hounslow, England, TW4 7BZ
               </p>
-              <p className="text-amber-400/90 text-xs mt-1">
+              <p className="text-brand-amber text-xs mt-1">
                 (Address note for client verification: brief noted &ldquo;New Bell House, 4 Earl Haig Close, Hounslow, London, UK, TW4 7BZ&rdquo; — statutory filing lists Flat 50).
               </p>
               <p className="mt-2">

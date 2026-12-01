@@ -7,6 +7,11 @@
   --background-navy: #080D1B;
   --background-soft: #F4F6FA;
   --foreground: #FFFFFF;
+  --brand-royal: #0055A5;
+  --brand-azure: #0099DD;
+  --brand-amber: #F79C29;
+  --brand-orange: #FF651F;
+  --brand-red: #E91D29;
 }
 
 html {

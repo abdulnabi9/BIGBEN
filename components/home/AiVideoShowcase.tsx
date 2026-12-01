@@ -83,7 +83,7 @@ export function AiVideoShowcase() {
             <div className="rounded-3xl bg-brand-surface border border-brand-border p-6 shadow-2xl space-y-6">
               <div className="flex items-center justify-between pb-4 border-b border-brand-border text-xs text-slate-400">
                 <span className="font-semibold text-white">AI Production Pipeline Showcase</span>
-                <span className="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 font-mono text-[11px]">
+                <span className="px-2.5 py-0.5 rounded-full bg-brand-azure/15 text-brand-azure border border-brand-azure/30 font-mono text-[11px]">
                   Pipeline Active
                 </span>
               </div>

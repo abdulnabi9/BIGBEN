@@ -99,14 +99,14 @@ export function ChatLeadModal({ isOpen, onClose, onSuccess }: ChatLeadModalProps
             <span className="w-2 h-2 rounded-full bg-brand-orange animate-pulse" />
             Project Enquiry & Quotation Brief
           </h3>
-          <p className="text-xs text-gray-400 mt-0.5">
+          <p className="text-xs text-slate-400 mt-0.5">
             Bespoke quotation from BIGBEN Designs Limited
           </p>
         </div>
         <button
           onClick={onClose}
           aria-label="Close enquiry form"
-          className="p-1 rounded-lg text-gray-400 hover:text-white hover:bg-white/10 transition-colors"
+          className="p-1 rounded-lg text-slate-400 hover:text-white hover:bg-white/10 transition-colors"
         >
           <X className="w-4 h-4" />
         </button>
@@ -114,11 +114,11 @@ export function ChatLeadModal({ isOpen, onClose, onSuccess }: ChatLeadModalProps
 
       {successData ? (
         <div className="my-auto py-6 text-center space-y-3">
-          <div className="w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center mx-auto border border-emerald-500/30">
+          <div className="w-12 h-12 rounded-full bg-brand-azure/20 text-brand-azure flex items-center justify-center mx-auto border border-brand-azure/30">
             <CheckCircle className="w-6 h-6" />
           </div>
           <h4 className="text-base font-bold text-white">Enquiry Received!</h4>
-          <p className="text-xs text-gray-300 max-w-xs mx-auto">
+          <p className="text-xs text-slate-300 max-w-xs mx-auto">
             Your reference code is{" "}
             <span className="font-mono text-brand-orange font-bold">
               {successData.referenceId}
@@ -127,7 +127,7 @@ export function ChatLeadModal({ isOpen, onClose, onSuccess }: ChatLeadModalProps
           </p>
           <button
             onClick={onClose}
-            className="mt-4 px-4 py-2 rounded-xl bg-brand-blue hover:bg-blue-600 text-white text-xs font-semibold transition-all shadow-md"
+            className="mt-4 px-4 py-2 rounded-xl bg-brand-royal hover:bg-brand-blue text-white text-xs font-semibold transition-all shadow-md"
           >
             Return to Conversation
           </button>
@@ -135,8 +135,8 @@ export function ChatLeadModal({ isOpen, onClose, onSuccess }: ChatLeadModalProps
       ) : (
         <form onSubmit={handleSubmit} className="space-y-3 my-2 text-xs">
           {error && (
-            <div className="p-2.5 rounded-lg bg-red-500/15 border border-red-500/30 text-red-300 flex items-start gap-2">
-              <AlertCircle className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
+            <div className="p-2.5 rounded-lg bg-brand-red/15 border border-brand-red/30 text-red-200 flex items-start gap-2">
+              <AlertCircle className="w-4 h-4 text-brand-red shrink-0 mt-0.5" />
               <span>{error}</span>
             </div>
           )}
@@ -154,7 +154,7 @@ export function ChatLeadModal({ isOpen, onClose, onSuccess }: ChatLeadModalProps
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
             <div>
-              <label className="block text-gray-400 font-medium mb-1">
+              <label className="block text-slate-400 font-medium mb-1">
                 Your Full Name *
               </label>
               <input
@@ -163,11 +163,11 @@ export function ChatLeadModal({ isOpen, onClose, onSuccess }: ChatLeadModalProps
                 value={formData.name}
                 onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                 placeholder="e.g. Alex Morgan"
-                className="w-full px-3 py-2 rounded-lg bg-white/5 border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-brand-blue text-xs"
+                className="w-full px-3 py-2 rounded-lg bg-white/5 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-brand-azure text-xs"
               />
             </div>
             <div>
-              <label className="block text-gray-400 font-medium mb-1">
+              <label className="block text-slate-400 font-medium mb-1">
                 Email Address *
               </label>
               <input
@@ -176,19 +176,19 @@ export function ChatLeadModal({ isOpen, onClose, onSuccess }: ChatLeadModalProps
                 value={formData.email}
                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                 placeholder="alex@company.co.uk"
-                className="w-full px-3 py-2 rounded-lg bg-white/5 border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-brand-blue text-xs"
+                className="w-full px-3 py-2 rounded-lg bg-white/5 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-brand-azure text-xs"
               />
             </div>
           </div>
 
           <div>
-            <label className="block text-gray-400 font-medium mb-1">
+            <label className="block text-slate-400 font-medium mb-1">
               Select Desired Service or Turnkey Pack *
             </label>
             <select
               value={formData.service}
               onChange={(e) => setFormData({ ...formData, service: e.target.value })}
-              className="w-full px-3 py-2 rounded-lg bg-[#0B132B] border border-white/10 text-white focus:outline-none focus:border-brand-blue text-xs"
+              className="w-full px-3 py-2 rounded-lg bg-brand-navy border border-white/10 text-white focus:outline-none focus:border-brand-azure text-xs"
             >
               <optgroup label="Turnkey Packages">
                 {VERIFIED_PACKAGES.map((p, idx) => (
@@ -208,7 +208,7 @@ export function ChatLeadModal({ isOpen, onClose, onSuccess }: ChatLeadModalProps
           </div>
 
           <div>
-            <label className="block text-gray-400 font-medium mb-1">
+            <label className="block text-slate-400 font-medium mb-1">
               Project Brief / Requirements *
             </label>
             <textarea
@@ -217,19 +217,19 @@ export function ChatLeadModal({ isOpen, onClose, onSuccess }: ChatLeadModalProps
               value={formData.description}
               onChange={(e) => setFormData({ ...formData, description: e.target.value })}
               placeholder="Tell us what you'd like to build, key goals, and any relevant links..."
-              className="w-full px-3 py-2 rounded-lg bg-white/5 border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-brand-blue text-xs resize-none"
+              className="w-full px-3 py-2 rounded-lg bg-white/5 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-brand-azure text-xs resize-none"
             />
           </div>
 
           <div className="grid grid-cols-2 gap-2.5">
             <div>
-              <label className="block text-gray-400 font-medium mb-1">
+              <label className="block text-slate-400 font-medium mb-1">
                 Estimated Budget (Optional)
               </label>
               <select
                 value={formData.budget}
                 onChange={(e) => setFormData({ ...formData, budget: e.target.value })}
-                className="w-full px-3 py-2 rounded-lg bg-[#0B132B] border border-white/10 text-white focus:outline-none focus:border-brand-blue text-xs"
+                className="w-full px-3 py-2 rounded-lg bg-brand-navy border border-white/10 text-white focus:outline-none focus:border-brand-azure text-xs"
               >
                 <option value="Under £1,000">Under £1,000</option>
                 <option value="£1,000 - £3,000">£1,000 - £3,000</option>
@@ -240,13 +240,13 @@ export function ChatLeadModal({ isOpen, onClose, onSuccess }: ChatLeadModalProps
               </select>
             </div>
             <div>
-              <label className="block text-gray-400 font-medium mb-1">
+              <label className="block text-slate-400 font-medium mb-1">
                 Target Timeline (Optional)
               </label>
               <select
                 value={formData.timeline}
                 onChange={(e) => setFormData({ ...formData, timeline: e.target.value })}
-                className="w-full px-3 py-2 rounded-lg bg-[#0B132B] border border-white/10 text-white focus:outline-none focus:border-brand-blue text-xs"
+                className="w-full px-3 py-2 rounded-lg bg-brand-navy border border-white/10 text-white focus:outline-none focus:border-brand-azure text-xs"
               >
                 <option value="Urgent (1 - 2 weeks)">Urgent (1 - 2 weeks)</option>
                 <option value="Within 1 Month">Within 1 Month</option>
@@ -258,15 +258,15 @@ export function ChatLeadModal({ isOpen, onClose, onSuccess }: ChatLeadModalProps
 
           {/* Consent Checkbox */}
           <div className="pt-1">
-            <label className="flex items-start gap-2 cursor-pointer text-gray-300">
+            <label className="flex items-start gap-2 cursor-pointer text-slate-300">
               <input
                 type="checkbox"
                 required
                 checked={formData.consent}
                 onChange={(e) => setFormData({ ...formData, consent: e.target.checked })}
-                className="mt-0.5 rounded bg-white/5 border-white/20 text-brand-blue focus:ring-0"
+                className="mt-0.5 rounded bg-white/5 border-white/20 text-brand-azure focus:ring-0"
               />
-              <span className="text-[11px] leading-tight text-gray-400">
+              <span className="text-[11px] leading-tight text-slate-400">
                 I consent to BIGBEN Designs Limited processing my details to prepare this quotation in accordance with the{" "}
                 <a href="/privacy-policy" target="_blank" className="text-brand-orange underline">
                   Privacy Policy
@@ -280,14 +280,14 @@ export function ChatLeadModal({ isOpen, onClose, onSuccess }: ChatLeadModalProps
               type="button"
               onClick={onClose}
               disabled={loading}
-              className="px-3 py-2 rounded-lg text-gray-400 hover:text-white transition-colors"
+              className="px-3 py-2 rounded-lg text-slate-400 hover:text-white transition-colors"
             >
               Cancel
             </button>
             <button
               type="submit"
               disabled={loading}
-              className="px-4 py-2 rounded-lg bg-gradient-to-r from-brand-blue to-brand-orange hover:opacity-95 text-white font-semibold transition-all flex items-center gap-1.5 shadow-md disabled:opacity-50"
+              className="px-4 py-2 rounded-lg bg-gradient-to-r from-brand-royal to-brand-orange hover:opacity-95 text-white font-semibold transition-all flex items-center gap-1.5 shadow-md disabled:opacity-50"
             >
               {loading ? (
                 <>

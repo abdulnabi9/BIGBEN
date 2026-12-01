@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Hero } from "@/components/home/Hero";
+import { IntroSection } from "@/components/home/IntroSection";
 import { ServicePillars } from "@/components/home/ServicePillars";
 import { AiVideoShowcase } from "@/components/home/AiVideoShowcase";
 import { ProcessSection } from "@/components/home/ProcessSection";
@@ -11,10 +12,13 @@ import { ArrowRight, CheckCircle2, ShieldCheck, Zap, Laptop, Clock, FileCheck } 
 export default function HomePage() {
   return (
     <>
-      {/* 1. Hero Section */}
+      {/* 1. Hero Section (Official Logo + Main Tagline) */}
       <Hero />
 
-      {/* 2. Five Major Service Pillars */}
+      {/* 2. Agency Introduction (Who We Are & Value Delivered) */}
+      <IntroSection />
+
+      {/* 3. Five Major Service Pillars (Clean, Structured & Navigable) */}
       <ServicePillars />
 
       {/* 3. Featured Portfolio Gallery */}
@@ -184,7 +188,7 @@ export default function HomePage() {
                     <ul className="space-y-1 text-xs text-slate-300">
                       {pkg.deliverables.slice(0, 4).map((d, i) => (
                         <li key={i} className="flex items-start gap-1.5">
-                          <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0 mt-0.5" />
+                          <CheckCircle2 className="w-3.5 h-3.5 text-brand-azure shrink-0 mt-0.5" />
                           <span className="leading-tight">{d}</span>
                         </li>
                       ))}
@@ -231,7 +235,7 @@ export default function HomePage() {
       <section className="py-20 md:py-28 bg-hero-gradient relative overflow-hidden border-t border-brand-border">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8 relative z-10">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-surface border border-brand-border text-xs font-semibold text-slate-300">
-            <span className="w-2 h-2 rounded-full bg-emerald-400" />
+            <span className="w-2 h-2 rounded-full bg-brand-azure" />
             <span>Accepting New UK &amp; International Projects</span>
           </div>
 

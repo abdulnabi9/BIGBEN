@@ -24,7 +24,7 @@ export function Footer() {
                 <span>hello@bigbendesigns.co.uk</span>
               </a>
               <div className="flex items-center gap-2 text-xs text-slate-400">
-                <span className="w-2 h-2 rounded-full bg-emerald-400 inline-block" />
+                <span className="w-2 h-2 rounded-full bg-brand-azure inline-block" />
                 <span>100% Online-First Working Model • Worldwide Client Service</span>
               </div>
             </div>
@@ -139,7 +139,7 @@ export function Footer() {
         <div className="mt-8 pt-8 border-t border-brand-border/60 text-xs text-slate-400 space-y-3">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div className="flex items-center gap-2">
-              <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
+              <ShieldCheck className="w-4 h-4 text-brand-azure shrink-0" />
               <span>
                 <strong>BIGBEN Designs Limited</strong> is a company registered in England & Wales (Company No.{" "}
                 <span className="text-white font-mono">13798421</span>). Incorporated on 13 December 2021.
@@ -154,7 +154,7 @@ export function Footer() {
           <div className="text-[11px] text-slate-300 leading-relaxed bg-brand-navy/60 p-3 rounded-lg border border-brand-border/40">
             <span className="text-slate-300 font-medium">Registered Office (Companies House Record):</span> Flat 50,
             New Bell House, 4 Earl Haig Close, Hounslow, England, TW4 7BZ.
-            <span className="text-amber-400/90 ml-1">
+            <span className="text-brand-amber ml-1">
               (Note for official client review: brief noted &ldquo;New Bell House, 4 Earl Haig Close, Hounslow, London, UK, TW4 7BZ&rdquo; — statutory filing includes Flat 50).
             </span>
           </div>

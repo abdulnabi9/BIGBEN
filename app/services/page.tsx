@@ -108,8 +108,8 @@ export default function ServicesPage() {
                 </div>
 
                 {/* Specialist AI Studio Banner */}
-                {cat.slug === "ai-video-growth" && (
-                  <div className="p-5 rounded-2xl bg-gradient-to-r from-blue-950/60 to-brand-navy border border-brand-primary/40 text-blue-200 text-xs sm:text-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xl">
+                {cat.slug === "ai-video" && (
+                  <div className="p-5 rounded-2xl bg-gradient-to-r from-brand-royal/25 to-brand-navy border border-brand-azure/40 text-slate-200 text-xs sm:text-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xl">
                     <div className="flex items-center gap-3">
                       <Sparkles className="w-5 h-5 text-brand-orange shrink-0" />
                       <div>
@@ -130,8 +130,8 @@ export default function ServicesPage() {
 
                 {/* Print-Ready Disclaimer Banner for Graphic Design Category */}
                 {isGraphicDesign && (
-                  <div className="p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-amber-200 text-xs sm:text-sm flex items-start gap-3">
-                    <AlertTriangle className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" />
+                  <div className="p-5 rounded-2xl bg-brand-amber/10 border border-brand-amber/35 text-slate-200 text-xs sm:text-sm flex items-start gap-3">
+                    <AlertTriangle className="w-5 h-5 text-brand-amber shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-white block font-semibold mb-0.5">
                         IMPORTANT NOTICE REGARDING PRINT WORK:
@@ -172,7 +172,7 @@ export default function ServicesPage() {
                           <ul className="space-y-1 text-xs text-slate-300">
                             {service.benefits.map((b, i) => (
                               <li key={i} className="flex items-start gap-1.5">
-                                <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0 mt-0.5" />
+                                <CheckCircle2 className="w-3.5 h-3.5 text-brand-azure shrink-0 mt-0.5" />
                                 <span className="leading-tight">{b}</span>
                               </li>
                             ))}

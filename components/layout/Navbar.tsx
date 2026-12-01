@@ -56,7 +56,7 @@ export function Navbar() {
                   href={link.href}
                   className={`text-sm font-medium transition-all relative py-1 flex items-center gap-1.5 ${
                     isActive ? "text-white font-bold" : "text-slate-300 hover:text-white"
-                  } ${link.isSpecial ? "px-3 py-1 rounded-full bg-brand-primary/15 border border-brand-primary/30 text-blue-200 hover:bg-brand-primary/25" : ""}`}
+                  } ${link.isSpecial ? "px-3 py-1 rounded-full bg-brand-royal/20 border border-brand-azure/40 text-brand-azure hover:bg-brand-royal/30" : ""}`}
                 >
                   {link.isSpecial && <Film className="w-3.5 h-3.5 text-brand-orange" />}
                   <span>{link.label}</span>

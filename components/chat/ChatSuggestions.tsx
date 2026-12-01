@@ -33,7 +33,7 @@ const STARTER_PROMPTS = [
 export function ChatSuggestions({ onSelect }: ChatSuggestionsProps) {
   return (
     <div className="space-y-2 my-2">
-      <div className="flex items-center gap-1.5 text-xs font-medium text-gray-400 px-1">
+      <div className="flex items-center gap-1.5 text-xs font-medium text-slate-400 px-1">
         <Sparkles className="w-3.5 h-3.5 text-brand-orange" />
         <span>Suggested questions:</span>
       </div>
@@ -44,9 +44,9 @@ export function ChatSuggestions({ onSelect }: ChatSuggestionsProps) {
             <button
               key={idx}
               onClick={() => onSelect(item.prompt)}
-              className="flex items-center gap-2.5 p-2.5 rounded-xl bg-white/5 hover:bg-brand-blue/15 border border-white/10 hover:border-brand-blue/40 text-left transition-all text-xs text-gray-300 hover:text-white group"
+              className="flex items-center gap-2.5 p-2.5 rounded-xl bg-white/5 hover:bg-brand-blue/15 border border-white/10 hover:border-brand-azure/40 text-left transition-all text-xs text-slate-300 hover:text-white group"
             >
-              <div className="p-1.5 rounded-lg bg-white/5 group-hover:bg-brand-blue/20 text-gray-400 group-hover:text-brand-orange transition-colors">
+              <div className="p-1.5 rounded-lg bg-white/5 group-hover:bg-brand-blue/20 text-slate-400 group-hover:text-brand-orange transition-colors">
                 <Icon className="w-3.5 h-3.5" />
               </div>
               <span className="font-medium line-clamp-1">{item.label}</span>
